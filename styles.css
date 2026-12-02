@@ -1,0 +1,13 @@
+/* fotos de los sospechosos: todas del mismo tamaño (cuadradas) */
+.sospechoso {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* capturas de los juegos: mismo alto en las dos tarjetas */
+.captura {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
