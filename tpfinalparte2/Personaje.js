@@ -34,7 +34,7 @@ class Personaje {
   mover() {
     let dx = 0;
     if (keyIsDown(LEFT_ARROW) || keyIsDown(65)) dx -= 1;   
-    if (keyIsDown(RIGHT_ARROW) || keyIsDown(68)) dx = 1;  
+    if (keyIsDown(RIGHT_ARROW) || keyIsDown(68)) dx += 1;  
 
     if (dx !== 0) {
       this.x += dx * this.velocidad;
